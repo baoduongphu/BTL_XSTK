@@ -1,0 +1,4 @@
+tap,tu_ngay,den_ngay,so_dong_goc,loai_do_thieu_Y,so_dong_sau_xu_ly,tong_o_dien_thieu_X
+train,1985-01-01,2015-12-31,11322,63,11259,185
+val,2016-01-01,2020-12-31,1827,0,1827,0
+test,2021-01-01,2025-12-31,1826,33,1793,698

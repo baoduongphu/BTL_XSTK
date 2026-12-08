@@ -1,0 +1,8 @@
+nhiem_vu,tep_mau,thuat_toan,hat_giong,co_quan_the,so_luot_rut,so_ngay_duy_nhat,so_luot_rut_trung,so_ngay_bi_lap,tan_suat_toi_da
+A1 & A2,A1_uoc_luong/Y_sample_200_with_replacement.csv,LCG,101,7608,200,198,2,2,2
+A3,A3_so_sanh_ghep_cap/PhuAn_NhaBe_paired_sample_200_with_replacement.csv,LCG,103,7424,200,200,0,0,1
+A4 (month_1_4),A4_nhom_thang/Y_sample_80_per_month_group_with_replacement.csv,LCG,104,2525,80,77,3,3,2
+A4 (month_5_8),A4_nhom_thang/Y_sample_80_per_month_group_with_replacement.csv,LCG,105,2521,80,80,0,0,1
+A4 (month_9_12),A4_nhom_thang/Y_sample_80_per_month_group_with_replacement.csv,LCG,106,2562,80,79,1,1,2
+A4 (tong 3 nhom),A4_nhom_thang/Y_sample_80_per_month_group_with_replacement.csv,LCG,"104, 105, 106",7608,240,236,4,4,2
+A5,A5_tuong_quan_hoi_quy/PhuAn_NhaBe_paired_sample_200_with_replacement.csv,LCG,105,7424,200,200,0,0,1

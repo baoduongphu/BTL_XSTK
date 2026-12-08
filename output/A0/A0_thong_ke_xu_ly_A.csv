@@ -1,0 +1,8 @@
+buoc_xu_ly,pham_vi_thoi_gian,so_dong_goc,so_dong_hop_le,so_dong_loai_na,ghi_chu
+Nguon du lieu goc,1985-01-01 -> 2025-12-31,14975,14975,0,raw_data/daily_7stations_1985_2025.csv
+A1/A4: Quan the Y (PhuAn_mean),2000-01-01 -> 2020-12-31,7671,7608,63,Loc gia tri rong/NA/NaN o PhuAn_mean
+"A3/A5/A6: Quan the ghep cap (PhuAn_mean, NhaBe_mean)",2000-01-01 -> 2020-12-31,7671,7424,247,Giu cac ngay hop le dong thoi ca PhuAn va NhaBe
+A2: Quan the tham chieu Y (PhuAn_mean),1985-01-01 -> 1999-12-31,5478,5478,0,Loc gia tri rong/NA/NaN o PhuAn_mean
+A4: Nhom thang month_1_4,2000-01-01 -> 2020-12-31 (thang 1-4),2525,2525,0,Chia tu quan the Y (A1/A4)
+A4: Nhom thang month_5_8,2000-01-01 -> 2020-12-31 (thang 5-8),2521,2521,0,Chia tu quan the Y (A1/A4)
+A4: Nhom thang month_9_12,2000-01-01 -> 2020-12-31 (thang 9-12),2562,2562,0,Chia tu quan the Y (A1/A4)
