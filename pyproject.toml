@@ -1,0 +1,22 @@
+[project]
+name = "btl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "2510019 Duong Phu Bao", email = "bao.duongphu@hcmut.edu.vn" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.1",
+    "scipy>=1.17.1",
+]
+
+[project.scripts]
+btl = "btl:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

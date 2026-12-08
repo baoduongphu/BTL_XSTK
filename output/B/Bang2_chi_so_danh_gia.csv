@@ -1,0 +1,6 @@
+﻿Chi so,Gia tri
+Do lech chuan goc (cua Y),22.7425
+RMSE_train (OLS),3.1688
+RMSE_val (OLS),7.3548
+Cac gia tri ky di (sigma1..sigma6),239.98 ; 76.69 ; 45.07 ; 36.80 ; 20.75 ; 16.27
+Chi so dieu kien (kappa),14.7459

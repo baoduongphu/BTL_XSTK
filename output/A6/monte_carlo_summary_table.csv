@@ -1,0 +1,4 @@
+n,R,reject_rate_paired,SE_MC_paired,reject_rate_welch,SE_MC_welch,mean_var_D_paired,mean_var_welch,theo_var_paired,theo_var_welch
+30,1000,0.05,0.0069,0.0,0.0,18.4548,951.1729,18.6002,945.8655
+100,1000,0.048,0.0068,0.0,0.0,18.8077,947.1089,18.6002,945.8655
+200,1000,0.038,0.006,0.0,0.0,18.5954,947.2252,18.6002,945.8655
