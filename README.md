@@ -80,10 +80,10 @@ Thực hiện lần lượt 4 bước sau (từ máy chưa cài đặt gì):
    ```
 
 3. **Clone dự án từ repository**:
-   Thay `<URL_REPO>` bằng đường dẫn repository của bạn rồi di chuyển vào thư mục dự án:
+   Clone repository và di chuyển vào thư mục dự án:
    ```powershell
-   git clone <URL_REPO>
-   cd <TEN_THU_MUC_REPO>
+   git clone https://github.com/baoduongphu/BTL_XSTK.git
+   cd BTL_XSTK
    ```
 
 4. **Cài đặt thư viện cho dự án**:
